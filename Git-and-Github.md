@@ -9,15 +9,15 @@
 
 ## Git Commands
 
-git init -> initializing git command. We need to use this firstly
-git add -> Adding file
-git -m commit "comment" -> Commenting to file
-git clone <repo link> -> Cloning repositories.
-git push <repo link> -> Sends files which are newly created or updated to the target repo.
-git diff -> Shows file differences 
-git status -> Shows which files are saved or not
-git rm -> removes the file from your working directory.
-git branch <branch name> -> This command creates new branch 
-git checkout -> work in different branches.
-git remote -> connects local repository to a remote server.
+### git init -> initializing git command. We need to use this firstly
+### git add -> Adding file
+### git -m commit "comment" -> Commenting to file
+### git clone <repo link> -> Cloning repositories.
+### git push <repo link> -> Sends files which are newly created or updated to the target repo.
+### git diff -> Shows file differences 
+### git status -> Shows which files are saved or not
+### git rm -> removes the file from your working directory.
+### git branch <branch name> -> This command creates new branch 
+### git checkout -> work in different branches.
+### git remote -> connects local repository to a remote server.
 
