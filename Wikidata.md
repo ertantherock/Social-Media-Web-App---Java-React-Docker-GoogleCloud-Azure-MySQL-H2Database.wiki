@@ -6,4 +6,4 @@
 
 ### In wikidata you can change API's and also there is query service in wikidata(SPARQL) too. 
 
-### You can edit or take data with API's from wikidata without any fee. 
+### You can edit or take data with API's from wikidata without any fee. 
